@@ -1,24 +1,25 @@
-<div align="center">
 
+# Hi, I'm NullGet
 
-## About me: <a href="https://nullgetdev.github.io/">See my personal web</a>
-  
-<div align="left">
-  
-- I am a .NET developer with extensive experience in building <a href="https://unity.com/">Unity</a> games and <a href="https://avaloniaui.net/">Avalonia</a> desktop applications. I also specialize in computer graphics such as space-themed HLSL shaders.
-- Recently, I have been focusing on <a href="https://godotengine.org/">Godot</a> and web development.
-- I am familiar with multiple IDEs, including the JetBrains suite and Visual Studio.
-- I am formerly known as TheNuggetXYZ.
+**_.NET Developer · Game Dev · Graphics & Shader Guy**
 
+_formerly known as TheNuggetXYZ_
 
-</div>
+## About me
+- I am a **.NET** developer - <a href="https://avaloniaui.net/">Avalonia</a> desktop apps.
+- I am a **game developer** - <a href="https://unity.com/">Unity</a> and <a href="https://godotengine.org/">Godot</a>.
+- I do computer **graphics** - space-themed **HLSL** shaders and procedural generation with **GLSL** shaders.
+- I am familiar with the **JetBrains** suite, **Visual Studio** and **VSCode**.
+
+## Tech stack
+
+**Languages & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,kotlin,java,html,css,js,py,md" alt="icons: cs,dotnet,kotlin,java,html,css,js,py,md"></img>
 
 ---
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,html,css,js,py,md" alt="cs,dotnet,java,html,css,js,py,md"></img>
+**Engines, Tools & IDEs**
 
----
+<img src="https://skillicons.dev/icons?i=godot,unity,androidstudio,rider,webstorm,idea,pycharm,visualstudio,blender" alt="icons: godot,unity,androidstudio,rider,webstorm,idea,pycharm,visualstudio,blender"></img>
 
-<img src="https://skillicons.dev/icons?i=unity,godot,rider,webstorm,idea,pycharm,visualstudio,blender" alt="unity,rider,webstorm,idea,pycharm,visualstudio,blender"></img>
-
-</div>
