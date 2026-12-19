@@ -7,7 +7,8 @@ _formerly known as TheNuggetXYZ_
 
 ## About me
 - I am a **.NET** developer - <a href="https://avaloniaui.net/">Avalonia</a> desktop apps.
-- I am a **game developer** - <a href="https://unity.com/">Unity</a> and <a href="https://godotengine.org/">Godot</a>.
+- I am a **Android** developer - <a href="https://developer.android.com/compose">Jetpack Compose</a> with <a href="https://developer.android.com/studio">Android Studio</a> in <a href="https://kotlinlang.org/">Kotlin</a>
+- I am a **game** developer - <a href="https://unity.com/">Unity</a> and <a href="https://godotengine.org/">Godot</a>.
 - I do computer **graphics** - space-themed **HLSL** shaders and procedural generation with **GLSL** shaders.
 - I am familiar with the **JetBrains** suite, **Visual Studio** and **VSCode**.
 
