@@ -1,7 +1,7 @@
 
 # Hi, I'm NullGet
 
-**_.NET Developer · Game Dev · Graphics & Shader Guy**
+**_.NET Developer · Game Dev · Graphics & Shader Guy_**
 
 _formerly known as TheNuggetXYZ_
 
